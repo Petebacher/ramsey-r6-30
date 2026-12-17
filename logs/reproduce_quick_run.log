@@ -1,0 +1,37 @@
+hashes OK
+1. Q1289.txt and Q1289.adj equal C(1289, 7, {0,2}) with g = 6: 368-regular, sha256(.adj) b56b5bbfc976ae0dbc1f19e7f9e973b7c050b9e920df5f1f3bf3a4f90b4a78d9
+2. translation and x -> 223x are automorphisms; 920 non-neighbours of 0 in 5 orbits of 184, representatives [2, 5, 7, 8, 14]
+3. 11 chk sub files rebuilt; every sha256 equals the one in chk's LOG.txt; K28 and K27 each cover all 5 orbits
+4. the 5 fclq_fast orbit files rebuilt byte for byte without nauty; their roots cover all 5 orbits
+5. clq tasks: K6 = clique of 5 in N(0); I30 (need 28) and I29 (need 27) each cover the 5 orbits once
+ALL CHECKS PASSED
+wrote 5 chk input files sub_1289_c<c>.adj to work
+In file included from /usr/include/string.h:548,
+                 from checkers/fclq_fast/fclq_fast.c:20:
+In function ‘memcpy’,
+    inlined from ‘peel’ at checkers/fclq_fast/fclq_fast.c:43:32,
+    inlined from ‘expand’ at checkers/fclq_fast/fclq_fast.c:98:25,
+    inlined from ‘main._omp_fn.2’ at checkers/fclq_fast/fclq_fast.c:263:10:
+/usr/include/x86_64-linux-gnu/bits/string_fortified.h:29:10: warning: ‘__builtin___memcpy_chk’ specified size between 18446744071562067968 and 18446744073709551615 exceeds maximum object size 9223372036854775807 [-Wstringop-overflow=]
+   29 |   return __builtin___memcpy_chk (__dest, __src, __len,
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   30 |                                  __glibc_objsize0 (__dest));
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~
+== clq: no K6 (no 5-clique inside N(0)); controls: a K5 and an independent 27-set exist
+SUMMARY tasks 1 found 0 none 1 nodes 13258
+SUMMARY tasks 1 found 1 none 0 nodes 3
+SUMMARY tasks 1 found 1 none 0 nodes 6030692
+== chk control: an independent 25-set in sub_1289_c14 with lowest vertex 0 (FOUND expected)
+FOUND 0 636 657 641 623 633 584 605 562 534 558 475 471 413 389 373 331 324 313 302 338 282 211 136 72
+== fclq_fast control: a clique of 24 in orbit000 (YES expected), and the two smallest orbit files at 28 and 27
+note: WORK_PROGRESS set, probes defaulted to 2000 so progress is measured in estimated nodes
+RESULT: clique of size 24 exists: YES
+note: WORK_PROGRESS set, probes defaulted to 2000 so progress is measured in estimated nodes
+RESULT: clique of size 28 exists: no
+note: WORK_PROGRESS set, probes defaulted to 2000 so progress is measured in estimated nodes
+RESULT: clique of size 28 exists: no
+note: WORK_PROGRESS set, probes defaulted to 2000 so progress is measured in estimated nodes
+RESULT: clique of size 27 exists: no
+note: WORK_PROGRESS set, probes defaulted to 2000 so progress is measured in estimated nodes
+RESULT: clique of size 27 exists: no
+quick run done

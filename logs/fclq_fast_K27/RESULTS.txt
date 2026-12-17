@@ -1,0 +1,5 @@
+red/orbit004_root7.txt RESULT: clique of size 27 exists: no
+red/orbit003_root4.txt RESULT: clique of size 27 exists: no
+red/orbit002_root3.txt RESULT: clique of size 27 exists: no
+red/orbit001_root1.txt RESULT: clique of size 27 exists: no
+red/orbit000_root0.txt RESULT: clique of size 27 exists: no

@@ -1,0 +1,38 @@
+file=orbit004_root7.txt n=123 edges=5106 symmetric=yes zero_diag=yes mode=clique T=26 threads=12
+root: 31 branch vertices after peeling 25 colour classes
+ESTIMATE: 1.626e+02 nodes over 31 root branches (2000 probes each, 0.0s)
+RESUME: 0 of 31 root branches already finished (0.000e+00 nodes incl. finished children) per orbit004_root7.done; 0 roots split into child units
+units: 31 to run (largest first)
+ROOT 1/31 v=71 nodes=12 est=1.303e+01 cum_nodes=1.200e+01 est_share_done=8.01% wall=0.0s
+ROOT 2/31 v=93 nodes=4 est=5.000e+00 cum_nodes=1.600e+01 est_share_done=11.09% wall=0.0s
+ROOT 3/31 v=96 nodes=4 est=5.000e+00 cum_nodes=2.000e+01 est_share_done=14.16% wall=0.0s
+ROOT 4/31 v=99 nodes=4 est=5.000e+00 cum_nodes=2.400e+01 est_share_done=17.24% wall=0.0s
+ROOT 5/31 v=108 nodes=4 est=5.000e+00 cum_nodes=2.800e+01 est_share_done=20.31% wall=0.0s
+ROOT 6/31 v=81 nodes=15 est=1.573e+01 cum_nodes=4.300e+01 est_share_done=29.99% wall=0.0s
+ROOT 7/31 v=86 nodes=10 est=1.100e+01 cum_nodes=5.300e+01 est_share_done=36.75% wall=0.0s
+ROOT 8/31 v=98 nodes=8 est=8.975e+00 cum_nodes=6.100e+01 est_share_done=42.27% wall=0.0s
+ROOT 9/31 v=85 nodes=8 est=8.993e+00 cum_nodes=6.900e+01 est_share_done=47.80% wall=0.0s
+ROOT 10/31 v=105 nodes=2 est=3.000e+00 cum_nodes=7.100e+01 est_share_done=49.65% wall=0.0s
+ROOT 11/31 v=115 nodes=2 est=3.000e+00 cum_nodes=7.300e+01 est_share_done=51.49% wall=0.0s
+ROOT 12/31 v=94 nodes=7 est=8.000e+00 cum_nodes=8.000e+01 est_share_done=56.41% wall=0.0s
+ROOT 13/31 v=101 nodes=1 est=2.000e+00 cum_nodes=8.100e+01 est_share_done=57.64% wall=0.0s
+ROOT 14/31 v=114 nodes=2 est=3.000e+00 cum_nodes=8.300e+01 est_share_done=59.49% wall=0.0s
+ROOT 15/31 v=110 nodes=1 est=2.000e+00 cum_nodes=8.400e+01 est_share_done=60.72% wall=0.0s
+ROOT 16/31 v=113 nodes=1 est=2.000e+00 cum_nodes=8.500e+01 est_share_done=61.95% wall=0.0s
+ROOT 17/31 v=116 nodes=1 est=2.000e+00 cum_nodes=8.600e+01 est_share_done=63.18% wall=0.0s
+ROOT 18/31 v=100 nodes=8 est=8.870e+00 cum_nodes=9.400e+01 est_share_done=68.63% wall=0.0s
+ROOT 19/31 v=118 nodes=1 est=2.000e+00 cum_nodes=9.500e+01 est_share_done=69.86% wall=0.0s
+ROOT 20/31 v=106 nodes=2 est=3.000e+00 cum_nodes=9.700e+01 est_share_done=71.71% wall=0.0s
+ROOT 21/31 v=111 nodes=5 est=6.000e+00 cum_nodes=1.020e+02 est_share_done=75.40% wall=0.0s
+ROOT 22/31 v=92 nodes=6 est=7.000e+00 cum_nodes=1.080e+02 est_share_done=79.70% wall=0.0s
+ROOT 23/31 v=119 nodes=2 est=3.000e+00 cum_nodes=1.100e+02 est_share_done=81.55% wall=0.0s
+ROOT 24/31 v=97 nodes=6 est=7.000e+00 cum_nodes=1.160e+02 est_share_done=85.85% wall=0.0s
+ROOT 25/31 v=104 nodes=5 est=6.000e+00 cum_nodes=1.210e+02 est_share_done=89.54% wall=0.0s
+ROOT 26/31 v=107 nodes=1 est=2.000e+00 cum_nodes=1.220e+02 est_share_done=90.77% wall=0.0s
+ROOT 27/31 v=117 nodes=1 est=2.000e+00 cum_nodes=1.230e+02 est_share_done=92.00% wall=0.0s
+ROOT 28/31 v=90 nodes=6 est=7.000e+00 cum_nodes=1.290e+02 est_share_done=96.31% wall=0.0s
+ROOT 29/31 v=120 nodes=1 est=2.000e+00 cum_nodes=1.300e+02 est_share_done=97.54% wall=0.0s
+ROOT 30/31 v=121 nodes=1 est=2.000e+00 cum_nodes=1.310e+02 est_share_done=98.77% wall=0.0s
+ROOT 31/31 v=122 nodes=1 est=2.000e+00 cum_nodes=1.320e+02 est_share_done=100.00% wall=0.0s
+nodes=132 wall=0.0s
+RESULT: clique of size 26 exists: no

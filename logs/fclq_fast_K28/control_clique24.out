@@ -1,0 +1,9 @@
+note: WORK_PROGRESS set, probes defaulted to 2000 so progress is measured in estimated nodes
+file=red/orbit000_root0.txt n=662 edges=158126 symmetric=yes zero_diag=yes mode=clique T=24 threads=8
+root: 557 branch vertices after peeling 23 colour classes
+ESTIMATE: 6.815e+11 nodes over 557 root branches (2000 probes each, 0.8s)
+split: 251 roots cut into child units
+units: 73966 to run (largest first)
+nodes=121470 wall=1.7s
+witness: 70 91 124 160 197 303 377 378 458 481 515 415 615 406 454 382 188 181 44 38 35 19 1 10  verified=yes
+RESULT: clique of size 24 exists: YES

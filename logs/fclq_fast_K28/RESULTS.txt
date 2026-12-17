@@ -1,0 +1,5 @@
+RESULT: clique of size 28 exists: no
+RESULT: clique of size 28 exists: no
+RESULT: clique of size 28 exists: no
+RESULT: clique of size 28 exists: no
+RESULT: clique of size 28 exists: no

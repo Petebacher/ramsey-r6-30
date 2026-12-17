@@ -1,0 +1,23 @@
+{
+  "repo": "ramsey-r6-30",
+  "title": "R(6,28) >= 1290, R(6,29) >= 1300 and R(6,30) >= 1312: a 1289-vertex Ramsey graph",
+  "description": "<p>A cyclotomic Cayley graph on 1289 vertices (the integers modulo the prime 1289, two vertices joined when the discrete logarithm of their difference to the base 6 is 0 or 2 modulo 7) that has no clique of 6 vertices and no independent set of 28 vertices, so R(6,28) &ge; 1290. Radziszowski's rule 2.3.h then gives R(6,29) &ge; 1300 and R(6,30) &ge; 1312, with consequences R(6,31) &ge; 1330 and R(6,32) &ge; 1353. No source we could find prints a value for these cells; the best values derivable from published results are 1190, 1211, 1260, 1282 and 1348. Two separately written exact programs found no independent 28-set, and three found none of size 29 or 30, each with positive controls. A standard-library script rebuilds the graph and every checker input from the definition. The programs were written by AI sessions inside this project and the result has not been refereed.</p>",
+  "version": "1.0",
+  "publication_date": "2026-12-17",
+  "creators": [
+    {
+      "name": "Chrisbacher, Peter J."
+    }
+  ],
+  "license": "cc-by-4.0",
+  "upload_type": "dataset",
+  "keywords": [
+    "Ramsey numbers",
+    "lower bounds",
+    "R(6,28)",
+    "R(6,29)",
+    "R(6,30)",
+    "cyclotomic graphs"
+  ],
+  "release_notes": "First public release. R(6,28) >= 1290 from the cyclotomic Cayley graph C(1289,7,{0,2}); R(6,29) >= 1300 and R(6,30) >= 1312 by rule 2.3.h. Includes the graph, three exact checkers, orbit files, logs, build.py and reproduce.sh."
+}

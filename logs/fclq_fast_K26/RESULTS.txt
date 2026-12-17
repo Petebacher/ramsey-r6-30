@@ -1,0 +1,5 @@
+orbit004_root7 RESULT: clique of size 26 exists: no
+orbit003_root4 RESULT: clique of size 26 exists: no
+orbit002_root3 RESULT: clique of size 26 exists: no
+orbit001_root1 RESULT: clique of size 26 exists: no
+orbit000_root0 RESULT: clique of size 26 exists: no

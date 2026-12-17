@@ -1,0 +1,6 @@
+file=red/orbit000_root0.txt n=662 edges=158126 symmetric=yes zero_diag=yes mode=clique T=24 threads=8
+root: 557 branch vertices after peeling 23 colour classes
+split: 387 roots cut into child units
+nodes=274547 wall=0.1s
+witness: 61 79 110 124 153 287 371 436 520 550 539 491 569 466 441 424 360 210 200 176 149 121 90 100  verified=yes
+RESULT: clique of size 24 exists: YES

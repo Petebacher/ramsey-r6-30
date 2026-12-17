@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this graph, please cite it as below."
+title: "R(6,28) >= 1290, R(6,29) >= 1300 and R(6,30) >= 1312: a 1289-vertex Ramsey graph"
+version: "1.0"
+date-released: 2026-12-17
+authors:
+  - family-names: Chrisbacher
+    given-names: Peter J.
+license: CC-BY-4.0
+abstract: "The cyclotomic Cayley graph C(1289, 7, {0,2}) on GF(1289) has no K6 and no independent set of 28 vertices, so R(6,28) >= 1290 (derived baseline 1190; no source we found prints a value). Rule 2.3.h of Radziszowski's survey then gives R(6,29) >= 1300 and R(6,30) >= 1312 (derived baselines 1211 and 1260, as of 17 December 2026). Two separately written exact programs (clq.c, fclq_fast) found no independent 28-set; three (chk.c, fclq_fast, clq.c) found no independent 29-set or 30-set, each with positive controls; a standard-library script rebuilds the graph and every checker input from the definition. All programs were written by AI sessions in this project; the result has not been refereed."
+keywords: [Ramsey numbers, lower bounds, cyclotomic graph, "R(6,28)", "R(6,29)", "R(6,30)"]
